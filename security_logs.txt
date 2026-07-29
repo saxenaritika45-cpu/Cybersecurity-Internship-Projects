@@ -1,0 +1,11 @@
+2026-07-19T10:00:01Z auth-service[1024]: Failed password for invalid user root from 192.168.1.150 port 49231 ssh2
+2026-07-19T10:00:03Z auth-service[1024]: Failed password for invalid user root from 192.168.1.150 port 49232 ssh2
+2026-07-19T10:00:05Z auth-service[1024]: Failed password for invalid user admin from 192.168.1.150 port 49235 ssh2
+2026-07-19T10:00:08Z auth-service[1024]: Failed password for invalid user admin from 192.168.1.150 port 49240 ssh2
+2026-07-19T10:00:10Z auth-service[1024]: Failed password for invalid user backup from 192.168.1.150 port 49242 ssh2
+2026-07-19T10:00:12Z auth-service[1024]: Accepted password for admin from 192.168.1.150 port 49246 ssh2
+2026-07-19T10:05:22Z web-server[2154]: 192.168.1.150 GET /index.php 200 - Mozilla/5.0
+2026-07-19T10:06:15Z web-server[2154]: 192.168.1.150 GET /admin/login.php 200 - Mozilla/5.0
+2026-07-19T10:08:44Z web-server[2154]: 192.168.1.150 GET /api/users?id=1%20OR%201=1 200 - Mozilla/5.0
+2026-07-19T10:10:02Z web-server[2154]: 192.168.1.150 GET /api/config/backup_dump.sql 404 - Mozilla/5.0
+2026-07-19T10:12:19Z database-service[992]: Warning: SQL Injection signature detected in query string execution.
